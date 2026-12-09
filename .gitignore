@@ -1,0 +1,15 @@
+# Configuracion local
+/config/config.php
+
+# Instalador
+/setup.php
+
+# Archivos privados
+/uploads/*
+!/uploads/.gitkeep
+
+# Variables y archivos temporales
+.env
+*.log
+.DS_Store
+Thumbs.db
