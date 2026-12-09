@@ -2,6 +2,10 @@
 
 Aplicación web PHP 8 + MySQL/MariaDB para ejecutar localmente con XAMPP.
 
+# SIGIV Pro — Sistema Integral de Gestión de Inventario y Ventas
+
+Aplicación web PHP 8 + MySQL/MariaDB para ejecutar localmente con XAMPP.
+
 ## Módulos incluidos
 - Inicio de sesión con contraseñas cifradas y roles administrador/vendedor.
 - Panel con indicadores y gráfico de ventas (Chart.js).
@@ -40,3 +44,7 @@ Aplicación web PHP 8 + MySQL/MariaDB para ejecutar localmente con XAMPP.
 - La factura se puede imprimir o guardar como PDF desde el diálogo de impresión del navegador.
 - La ganancia reportada es una estimación bruta basada en precio de venta menos costo registrado; no incluye gastos operativos ni impuestos.
 - Es un proyecto académico local. Antes de desplegarlo públicamente se requiere endurecimiento adicional, HTTPS, copias de seguridad, política de contraseñas, controles de permisos por acción y revisión de seguridad.
+
+# SIGIV-PRO
+Sistema Integral de Gestión de Inventario y Ventas.
+
